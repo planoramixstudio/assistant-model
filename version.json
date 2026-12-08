@@ -1,0 +1,5 @@
+{
+  "model": "multilingual-e5-small",
+  "dtype": "q8",
+  "transformers": "3.5.1"
+}

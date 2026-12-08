@@ -1,0 +1,8 @@
+{
+  "size": 118308185,
+  "parts": [
+    "model_quantized.onnx.part000",
+    "model_quantized.onnx.part001",
+    "model_quantized.onnx.part002"
+  ]
+}
